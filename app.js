@@ -5,7 +5,7 @@ app.get("/", (req, res) => {
   res.send("Hello DevOps! 🚀");
 });
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => console.log(`App running on port ${PORT}`));
 
 module.exports = app;
